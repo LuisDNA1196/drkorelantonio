@@ -1,7 +1,7 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://www.drkorel.mx",
+  site: "https://www.drkorelhernandez.com",
   output: "static",
   build: {
     inlineStylesheets: "auto",
