@@ -37,6 +37,11 @@ import { doctor } from "../config/doctor";
     </a>
   </>
 )}
+{service.title.toLowerCase().includes("gastrointestinal") && (
+  <a href="/apendicitis">
+    Cirugía de apéndice <span aria-hidden="true">→</span>
+  </a>
+)}
   <a href="#contacto" aria-label={`Solicitar valoración para ${service.title}`}>
     Solicitar valoración <span aria-hidden="true">↗</span>
   </a>
