@@ -58,14 +58,14 @@ tagline:
   certifications: [
     "Consejo Mexicano de Cirugía General",
     "Asociación Mexicana de Cirugía General",
-    credentials: {
-  medicalLicense: "12418072",
-  specialistLicense: "15027629",
-  specialtyUniversity: "Universidad De Guadalajara",
-  boardCertificate: "C25005025",
-  cofeprisNotice: "2614105036A01611",
-},
-
+  ],
+  credentials: {
+    medicalLicense: "12418072",
+    specialistLicense: "15027629",
+    specialtyUniversity: "Universidad de Guadalajara",
+    boardCertificate: "C25005025",
+    cofeprisNotice: "2614105036A01611",
+  },
   ],
   address: "Hospital Ángeles Andares, Av. Patria 1355, Piso 18, Consultorio 1825B, Puerta de Hierro, 45116 Zapopan, Jalisco.",
   phone: "+52 33 1605 4777",
