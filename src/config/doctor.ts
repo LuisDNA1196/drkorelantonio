@@ -26,6 +26,13 @@ export interface DoctorConfig {
   // experienceYears: number;
   hospitals: string[];
   certifications: string[];
+  credentials: {
+  medicalLicense: string;
+  specialistLicense: string;
+  specialtyUniversity: string;
+  boardCertificate: string;
+  cofeprisNotice: string;
+};
   address: string;
   phone: string;
   whatsapp: string;
@@ -51,6 +58,13 @@ tagline:
   certifications: [
     "Consejo Mexicano de Cirugía General",
     "Asociación Mexicana de Cirugía General",
+    credentials: {
+  medicalLicense: "12418072",
+  specialistLicense: "15027629",
+  specialtyUniversity: "Universidad De Guadalajara",
+  boardCertificate: "C25005025",
+  cofeprisNotice: "2614105036A01611",
+},
 
   ],
   address: "Hospital Ángeles Andares, Av. Patria 1355, Piso 18, Consultorio 1825B, Puerta de Hierro, 45116 Zapopan, Jalisco.",
