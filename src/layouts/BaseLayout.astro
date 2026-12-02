@@ -10,10 +10,12 @@ interface Props {
 }
 
 const {
-title = `Cirujano general en Guadalajara y Zapopan | ${doctor.name}`,
+  title = `Cirujano general en Guadalajara y Zapopan | ${doctor.name}`,
   description = doctor.tagline,
 } = Astro.props;
+
 const canonical = new URL(Astro.url.pathname, doctor.siteUrl);
+
 const socialImage = await getImage({
   src: heroImage,
   width: 1200,
@@ -22,9 +24,9 @@ const socialImage = await getImage({
   format: "jpg",
   quality: 82,
 });
+
 const socialImageUrl = new URL(socialImage.src, doctor.siteUrl);
 
-const physicianSchema = {
 const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
@@ -60,7 +62,6 @@ const physicianSchema = {
   ],
 };
 ---
-
 <!doctype html>
 <html lang="es">
   <head>
