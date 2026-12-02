@@ -265,22 +265,20 @@ const whatsapp = whatsappUrl(
       </div>
     </section>
   </main>
-
-  <footer class="procedure-footer">
-    <div class="container">
-      <p>© {new Date().getFullYear()} {doctor.name}.</p>
-      <p>
-  Cédula profesional: {doctor.credentials.medicalLicense}
-  · Cédula de especialista: {doctor.credentials.specialistLicense}
-</p>
-<p>{doctor.credentials.specialtyUniversity}</p>
-<p>Certificación CMCG: {doctor.credentials.boardCertificate}</p>
-<p>Aviso publicitario COFEPRIS: {doctor.credentials.cofeprisNotice}</p>
-        La información de este sitio no sustituye una consulta médica.
-      </p>
-      <a href="/">Volver a la página principal</a>
-    </div>
-  </footer>
+<footer class="procedure-footer">
+  <div class="container">
+    <p>© {new Date().getFullYear()} {doctor.name}.</p>
+    <p>
+      Cédula profesional: {doctor.credentials.medicalLicense}
+      · Cédula de especialista: {doctor.credentials.specialistLicense}
+    </p>
+    <p>{doctor.credentials.specialtyUniversity}</p>
+    <p>Certificación CMCG: {doctor.credentials.boardCertificate}</p>
+    <p>Aviso publicitario COFEPRIS: {doctor.credentials.cofeprisNotice}</p>
+    <p>La información de este sitio no sustituye una consulta médica.</p>
+    <a href="/">Volver a la página principal</a>
+  </div>
+</footer>
 </BaseLayout>
 
 <style>
