@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import RelatedServices from "../components/RelatedServices.astro";
 import { Image } from "astro:assets";
 import heroImage from "../assets/doctor-korel-hero.jpg";
 import { doctor, whatsappUrl } from "../config/doctor";
@@ -241,7 +242,7 @@ const whatsapp = whatsappUrl(
         </li>
       </ul>
     </section>
-
+<RelatedServices />
     <section class="procedure-cta">
       <div class="container">
         <h2>Valoración de hernia inguinal en Guadalajara y Zapopan</h2>
