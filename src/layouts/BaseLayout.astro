@@ -25,22 +25,39 @@ const socialImage = await getImage({
 const socialImageUrl = new URL(socialImage.src, doctor.siteUrl);
 
 const physicianSchema = {
+const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
+  "@id": `${doctor.siteUrl}#physician`,
   name: doctor.name,
-medicalSpecialty: "https://schema.org/Surgical",
-  description,
+  medicalSpecialty: "https://schema.org/Surgical",
+  description: doctor.tagline,
   url: doctor.siteUrl,
+  image: socialImageUrl.href,
   telephone: doctor.phone,
   email: doctor.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: doctor.address,
-addressLocality: "Zapopan",
-addressRegion: "Jalisco",
-addressCountry: "MX",
+    streetAddress: "Av. Patria 1355, Hospital Ángeles Andares, Piso 18, Consultorio 1825B, Puerta de Hierro",
+    addressLocality: "Zapopan",
+    addressRegion: "Jalisco",
+    postalCode: "45116",
+    addressCountry: "MX",
   },
-  sameAs: Object.values(doctor.socials),
+  areaServed: [
+    {
+      "@type": "City",
+      name: "Guadalajara",
+    },
+    {
+      "@type": "City",
+      name: "Zapopan",
+    },
+  ],
+  sameAs: [
+    doctor.socials.instagram,
+    doctor.socials.facebook,
+  ],
 };
 ---
 
