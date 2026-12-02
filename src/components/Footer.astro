@@ -18,6 +18,11 @@ import { doctor } from "../config/doctor";
         loading="lazy"
       />
       <small>Atención quirúrgica con experiencia, claridad y sentido humano.</small>
+<div class="legal-credentials">
+  <small>Cédula profesional: {doctor.credentials.medicalLicense}</small>
+  <small>Cédula de especialista: {doctor.credentials.specialistLicense}</small>
+  <small>Aviso publicitario COFEPRIS: {doctor.credentials.cofeprisNotice}</small>
+</div>
     </div>
     <div>
       <h3>Navegación</h3>
@@ -146,4 +151,11 @@ import { doctor } from "../config/doctor";
       flex-direction: column;
     }
   }
+.legal-credentials {
+  display: grid;
+  gap: 5px;
+  margin-top: 18px;
+  font-size: .78rem;
+  line-height: 1.5;
+}
 </style>
