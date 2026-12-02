@@ -292,3 +292,169 @@ const whatsapp = whatsappUrl(
     </div>
   </footer>
 </BaseLayout>
+<style>
+  .page-header {
+    background: #050d22;
+    color: white;
+    padding: 20px 0;
+  }
+
+  .page-header .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .vesicula-hero {
+    background: linear-gradient(135deg, #050d22, #0b2558);
+    color: white;
+    padding: 90px 0;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .eyebrow {
+    color: #b7d0f6;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: .8rem;
+    font-weight: 700;
+  }
+
+  h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 400;
+    line-height: 1.08;
+    margin: 20px 0;
+  }
+
+  .intro {
+    font-size: 1.25rem;
+    line-height: 1.65;
+  }
+
+  .vesicula-hero .button {
+    margin-top: 25px;
+  }
+
+  .procedure-image {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+  }
+
+  .content-section {
+    max-width: 960px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+    line-height: 1.8;
+  }
+
+  .content-section h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 400;
+    color: #0b2558;
+    margin: 48px 0 20px;
+  }
+
+  .content-section p {
+    margin-bottom: 18px;
+  }
+
+  .content-section ul {
+    padding-left: 25px;
+    margin: 20px 0;
+  }
+
+  .content-section ul a {
+    text-decoration: underline;
+  }
+
+  .symptom-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+  }
+
+  .info-card {
+    background: #f3f6fa;
+    border: 1px solid #dce4ed;
+    padding: 24px;
+    border-radius: 14px;
+    color: #0b2558;
+  }
+
+  .warning {
+    border-left: 4px solid #b45309;
+    background: #fff7ed;
+    color: #78350f;
+    padding: 24px;
+    margin: 35px 0;
+    border-radius: 8px;
+  }
+
+  details {
+    border-bottom: 1px solid #dce4ed;
+    padding: 20px 0;
+  }
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: #0b2558;
+  }
+
+  details p {
+    margin-top: 15px;
+  }
+
+  .procedure-cta {
+    background: #0b2558;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+  }
+
+  .procedure-cta h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 400;
+  }
+
+  .procedure-cta .button {
+    margin-top: 24px;
+  }
+
+  .procedure-footer {
+    background: #050d22;
+    color: #b7c4d8;
+    text-align: center;
+    padding: 30px 15px;
+    font-size: .8rem;
+  }
+
+  @media (max-width: 720px) {
+    .hero-grid,
+    .symptom-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .vesicula-hero {
+      padding: 55px 0;
+    }
+
+    .content-section {
+      padding-top: 30px;
+      padding-bottom: 40px;
+    }
+  }
+</style>
