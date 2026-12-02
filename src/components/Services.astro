@@ -21,9 +21,16 @@ import { doctor } from "../config/doctor";
           </div>
           <h3>{service.title}</h3>
           <p>{service.description}</p>
-          <a href="#contacto" aria-label={`Solicitar valoración para ${service.title}`}>
-            Solicitar valoración <span aria-hidden="true">↗</span>
-          </a>
+         <div class="service-links">
+  {service.title.toLowerCase().includes("vesícula") && (
+    <a href="/cirugia-de-vesicula">
+      Más información <span aria-hidden="true">→</span>
+    </a>
+  )}
+  <a href="#contacto" aria-label={`Solicitar valoración para ${service.title}`}>
+    Solicitar valoración <span aria-hidden="true">↗</span>
+  </a>
+</div>
         </article>
       ))}
     </div>
@@ -108,12 +115,18 @@ import { doctor } from "../config/doctor";
     font-size: .93rem;
   }
 
-  article a {
-    margin-top: auto;
-    color: var(--teal-600);
-    font-size: .83rem;
-    font-weight: 800;
-  }
+.service-links {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+article a {
+  color: var(--teal-600);
+  font-size: .83rem;
+  font-weight: 800;
+}
 
   @media (max-width: 900px) {
     .services-grid {
