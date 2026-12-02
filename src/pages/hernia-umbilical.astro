@@ -1,0 +1,294 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { Image } from "astro:assets";
+import heroImage from "../assets/doctor-korel-hero.jpg";
+import { doctor, whatsappUrl } from "../config/doctor";
+
+const whatsapp = whatsappUrl(
+  "Hola, encontré su página web sobre cirugía de hernia umbilical y me gustaría agendar una valoración."
+);
+---
+
+<BaseLayout
+  title="Cirugía de hernia umbilical en Guadalajara y Zapopan | Dr. Korel Hernández"
+  description="Diagnóstico y reparación quirúrgica de hernia umbilical en Guadalajara y Zapopan. Valoración especializada en Hospital Ángeles Andares."
+>
+  <header class="page-header">
+    <div class="container">
+      <a href="/">← Volver al inicio</a>
+      <span>{doctor.name}</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="vesicula-hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Cirugía general · Guadalajara y Zapopan</p>
+
+          <h1>Cirugía de hernia umbilical</h1>
+
+          <p class="intro">
+            Diagnóstico y tratamiento especializado de hernias
+            umbilicales y defectos de la pared abdominal.
+          </p>
+
+          <p>
+            Cada paciente requiere una valoración individualizada
+            para determinar la necesidad de cirugía y la técnica
+            de reparación más adecuada.
+          </p>
+
+          <a
+            class="button button-primary"
+            href={whatsapp}
+            target="_blank"
+            rel="noopener"
+            data-whatsapp-conversion="true"
+          >
+            Agendar valoración →
+          </a>
+        </div>
+
+        <Image
+          src={heroImage}
+          alt={`${doctor.name} en quirófano`}
+          width={800}
+          format="webp"
+          class="procedure-image"
+          loading="eager"
+        />
+      </div>
+    </section>
+
+    <section class="content-section container">
+
+      <h2>¿Qué es una hernia umbilical?</h2>
+
+      <p>
+        Una hernia umbilical se produce cuando existe un defecto
+        en la pared abdominal a nivel del ombligo, que permite
+        la salida de grasa o de algún órgano abdominal.
+      </p>
+
+      <p>
+        Habitualmente, una hernia está constituida por tres elementos:
+      </p>
+
+      <ul>
+        <li><strong>Defecto:</strong> abertura en la pared abdominal.</li>
+        <li><strong>Saco herniario:</strong> envoltura que protruye a través del defecto.</li>
+        <li><strong>Contenido:</strong> grasa o estructuras abdominales que ocupan el saco.</li>
+      </ul>
+
+      <h2>¿Por qué se forman las hernias umbilicales?</h2>
+
+      <p>
+        Existen diferentes factores que pueden favorecer su aparición,
+        entre ellos la obesidad, los embarazos y el aumento de la
+        presión dentro del abdomen.
+      </p>
+
+      <h2>¿Cuáles son los síntomas?</h2>
+
+      <div class="symptom-grid">
+        <div class="info-card">
+          <h3>Abultamiento en el ombligo</h3>
+          <p>
+            Puede hacerse más evidente al toser, permanecer de pie
+            o realizar esfuerzos.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Dolor abdominal</h3>
+          <p>
+            Molestias localizadas alrededor del ombligo,
+            especialmente durante ciertas actividades.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Sensación de presión</h3>
+          <p>
+            Incomodidad o sensación de tensión en la región umbilical.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Aumento de tamaño</h3>
+          <p>
+            El abultamiento puede crecer progresivamente con el tiempo.
+          </p>
+        </div>
+      </div>
+
+      <div class="warning">
+        <h3>¿Cuándo acudir a urgencias?</h3>
+        <p>
+          Si presentas dolor intenso, cambios de coloración en la piel,
+          náuseas, vómitos o un abultamiento que repentinamente
+          deja de reducirse, acude a un servicio de urgencias.
+          Estos síntomas pueden indicar una complicación.
+        </p>
+      </div>
+
+      <h2>¿Cómo se diagnostica una hernia umbilical?</h2>
+
+      <p>
+        El diagnóstico generalmente se realiza mediante una
+        exploración física durante la consulta.
+        En casos seleccionados puede ser necesario solicitar
+        un ultrasonido o una tomografía.
+      </p>
+
+      <h2>¿Todas las hernias umbilicales necesitan cirugía?</h2>
+
+      <p>
+        En adultos, el defecto de la pared abdominal generalmente
+        no se cierra de manera espontánea.
+        La cirugía es el tratamiento definitivo.
+      </p>
+
+      <p>
+        Algunas hernias asintomáticas pueden mantenerse bajo
+        vigilancia médica. Cuando provocan dolor, molestias
+        o complicaciones, puede estar indicada su reparación quirúrgica.
+      </p>
+
+      <h2>Opciones de tratamiento quirúrgico</h2>
+
+      <div class="symptom-grid">
+        <div class="info-card">
+          <h3>Cirugía abierta</h3>
+          <p>
+            Reparación del defecto mediante una incisión
+            en la región umbilical.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <h3>Cirugía laparoscópica</h3>
+          <p>
+            Técnica de mínima invasión que puede considerarse
+            en pacientes seleccionados, dependiendo del tamaño
+            del defecto y otros factores clínicos.
+          </p>
+        </div>
+      </div>
+
+      <h2>¿Es necesario utilizar una malla?</h2>
+
+      <p>
+        La malla quirúrgica permite reforzar la pared abdominal
+        y disminuir el riesgo de que la hernia vuelva a aparecer.
+      </p>
+
+      <p>
+        En defectos muy pequeños puede considerarse una reparación
+        mediante sutura. La decisión depende del tamaño del defecto,
+        las características de la hernia y los factores de riesgo
+        de cada paciente.
+      </p>
+
+      <p>
+        Como en cualquier procedimiento quirúrgico, existen riesgos
+        y posibles complicaciones que deben explicarse durante
+        la valoración preoperatoria.
+      </p>
+
+      <h2>Preguntas frecuentes</h2>
+
+      <details>
+        <summary>¿Una hernia umbilical puede desaparecer sin cirugía?</summary>
+        <p>
+          En adultos, generalmente no. Una faja puede proporcionar
+          soporte temporal, pero no corrige el defecto de la
+          pared abdominal.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Puedo hacer ejercicio si tengo una hernia umbilical?</summary>
+        <p>
+          Depende de los síntomas y las características de la hernia.
+          Las recomendaciones sobre actividad física deben
+          individualizarse.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Siempre necesito una malla?</summary>
+        <p>
+          No necesariamente. El tamaño del defecto y los factores
+          de riesgo de recurrencia son importantes para elegir
+          la técnica de reparación.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Cuánto tiempo tarda la recuperación?</summary>
+        <p>
+          Depende de la técnica quirúrgica, la evolución clínica
+          y las actividades habituales de cada paciente.
+        </p>
+      </details>
+
+      <details>
+        <summary>¿Cuánto cuesta una cirugía de hernia umbilical?</summary>
+        <p>
+          El costo depende de la técnica, los materiales quirúrgicos
+          y los recursos hospitalarios necesarios.
+          Durante la consulta se puede elaborar una cotización
+          individualizada.
+        </p>
+      </details>
+
+      <h2>Fuentes de información médica</h2>
+
+      <ul>
+        <li>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/31916607/"
+             target="_blank" rel="noopener">
+            European Hernia Society y Americas Hernia Society —
+            Guías para el tratamiento de hernias umbilicales
+            y epigástricas, 2020.
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facs.org/for-patients/the-day-of-your-surgery/adult-umbilical-hernia/"
+             target="_blank" rel="noopener">
+            American College of Surgeons — Hernia umbilical en adultos.
+          </a>
+        </li>
+      </ul>
+
+    </section>
+
+    <section class="procedure-cta">
+      <div class="container">
+        <h2>Valoración de hernia umbilical en Guadalajara y Zapopan</h2>
+        <p>{doctor.name} · Cirugía general y laparoscópica</p>
+        <p>{doctor.address}</p>
+
+        <a
+          class="button button-primary"
+          href={whatsapp}
+          target="_blank"
+          rel="noopener"
+          data-whatsapp-conversion="true"
+        >
+          Agendar consulta por WhatsApp →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="procedure-footer">
+    <div class="container">
+      <p>© {new Date().getFullYear()} {doctor.name}.</p>
+      <p>La información de este sitio no sustituye una consulta médica.</p>
+      <a href="/">Volver a la página principal</a>
+    </div>
+  </footer>
+</BaseLayout>
