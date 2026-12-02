@@ -20,11 +20,11 @@ import { doctor, whatsappUrl } from "../config/doctor";
   <div class="container hero-inner">
     <div class="hero-content">
       <span class="hero-badge"><span aria-hidden="true">✓</span> Atención personalizada</span>
-      <p class="eyebrow">{doctor.specialty} · Guadalajara</p>
+   <p class="eyebrow">{doctor.specialty} · Guadalajara y Zapopan</p>
       <h1 id="hero-title">{doctor.name}</h1>
       <p class="hero-copy">{doctor.tagline}</p>
       <div class="hero-actions">
-        <a class="button button-primary" href={whatsappUrl()} target="_blank" rel="noopener">
+<a class="button button-primary" href={whatsappUrl()} target="_blank" rel="noopener" data-whatsapp-conversion="true">
           Agendar consulta <span aria-hidden="true">→</span>
         </a>
         <a class="button hero-secondary" href="#servicios">Conocer servicios</a>
