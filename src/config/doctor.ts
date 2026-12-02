@@ -26,8 +26,8 @@ export interface DoctorConfig {
   // experienceYears: number;
   hospitals: string[];
   certifications: string[];
-  address: string;
-  phone: string;
+  address: "Hospital Ángeles Andares, Av. Patria 1355, Piso 18, Consultorio 1825B, Puerta de Hierro, 45116 Zapopan, Jalisco.",
+  phone: "+52 33 1605 4777",
   whatsapp: string;
   email: string;
   schedule: string[];
@@ -43,8 +43,8 @@ export const doctor: DoctorConfig = {
   name: "Dr.  Korel Hernandez",
   firstName: "",
   specialty: "Cirujano General",
-  tagline:
-    "Atención quirúrgica segura, ética y personalizada para brindarte la mejor solución.",
+tagline:
+  "Especialista en cirugía general y laparoscópica. Atención personalizada para enfermedades de la vesícula biliar, hernias y otros padecimientos abdominales.",
   bio: "Mi compromiso es acompañarte con claridad desde la primera consulta hasta tu recuperación. Combino experiencia quirúrgica, técnicas de mínima invasión y un trato cercano para que tomes decisiones informadas y seguras.",
   // experienceYears: 3,
   hospitals: ["Zona Metropolitana de Guadalajara"],
@@ -60,29 +60,29 @@ export const doctor: DoctorConfig = {
   schedule: ["Lunes a viernes · 09:00–19:00", "Sábado · 09:00–14:00"],
   socials: {
     instagram: "https://www.instagram.com/dr.korel/",
-    facebook: "https://facebook.com/",
+    facebook: "https://www.facebook.com/profile.php?id=61588395500230",
     linkedin: "https://linkedin.com/",
   },
   services: [
     {
       icon: "✦",
-      title: "Consulta de primera vez",
+      title: "Consulta de cirugía general",
       description: "Evaluación integral, diagnóstico claro y un plan de tratamiento hecho para ti.",
     },
     {
       icon: "◇",
-      title: "Hernias",
+      title: "Cirugía de Hernias",
       description: "Diagnóstico y reparación de hernias inguinales, umbilicales y de pared abdominal.",
     },
     {
       icon: "◌",
-      title: "Cirugía de mínima invasión",
+      title: "Cirugía laparoscópican",
       description:
         "Procedimientos laparoscópicos cuando están indicados, con incisiones más pequeñas.",
     },
     {
       icon: "◒",
-      title: "Vesícula",
+      title: "Cirugía de vesícula biliar",
       description: "Valoración y tratamiento de cálculos e inflamación de la vesícula biliar.",
     },
     {
@@ -99,18 +99,18 @@ export const doctor: DoctorConfig = {
   ],
   testimonials: [
     {
-      name: "Mariana López",
+      name: "Hector Marquez",
       treatment: "Cirugía de vesícula",
       comment:
-        "Desde la primera consulta me explicó todo con mucha claridad. La cirugía y mi recuperación fueron mejor de lo que esperaba.",
+        "El doctor Korel te da mucha confianza, te tranquiliza y su cirugía de mínima invasión hace muy fácil tu recuperación lo recomiendo 100 %, gracias te estoy muy agradecido",
       rating: 5,
       photoPosition: "left",
     },
     {
-      name: "Roberto Hernández",
+      name: "Ricardo Gutierrez",
       treatment: "Reparación de hernia",
       comment:
-        "Excelente trato y seguimiento. Siempre tuve respuesta a mis dudas y regresé a mis actividades muy pronto.",
+        "Muy buen doctor. De un problema me libro de cirujia y otra cirujia que no se pudo evitar, tuvo resultados excelentes.",
       rating: 5,
       photoPosition: "center",
     },
@@ -150,5 +150,5 @@ export const doctor: DoctorConfig = {
   siteUrl: "https://drkorelhernandez.com/",
 };
 
-export const whatsappUrl = (message = "Hola, quiero agendar una consulta.") =>
+export const whatsappUrl = (message = "Hola, vi su página web y me gustaría agendar una consulta.") =>
   `https://wa.me/${doctor.whatsapp}?text=${encodeURIComponent(message)}`;
