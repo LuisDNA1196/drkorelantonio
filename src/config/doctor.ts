@@ -76,7 +76,7 @@ tagline:
     },
     {
       icon: "◌",
-      title: "Cirugía laparoscópican",
+      title: "Cirugía laparoscópica",
       description:
         "Procedimientos laparoscópicos cuando están indicados, con incisiones más pequeñas.",
     },
