@@ -66,7 +66,6 @@ tagline:
     boardCertificate: "C25005025",
     cofeprisNotice: "2614105036A01611",
   },
-  ],
   address: "Hospital Ángeles Andares, Av. Patria 1355, Piso 18, Consultorio 1825B, Puerta de Hierro, 45116 Zapopan, Jalisco.",
   phone: "+52 33 1605 4777",
   whatsapp: "523316054777",
