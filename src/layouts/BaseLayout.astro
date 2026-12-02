@@ -10,7 +10,7 @@ interface Props {
 }
 
 const {
-  title = `${doctor.name} | ${doctor.specialty} en GDL`,
+title = `Cirujano general en Guadalajara y Zapopan | ${doctor.name}`,
   description = doctor.tagline,
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, doctor.siteUrl);
@@ -28,7 +28,7 @@ const physicianSchema = {
   "@context": "https://schema.org",
   "@type": "Physician",
   name: doctor.name,
-  medicalSpecialty: "Surgery",
+medicalSpecialty: "https://schema.org/Surgical",
   description,
   url: doctor.siteUrl,
   telephone: doctor.phone,
@@ -36,8 +36,9 @@ const physicianSchema = {
   address: {
     "@type": "PostalAddress",
     streetAddress: doctor.address,
-    addressLocality: "Ciudad de México",
-    addressCountry: "MX",
+addressLocality: "Zapopan",
+addressRegion: "Jalisco",
+addressCountry: "MX",
   },
   sameAs: Object.values(doctor.socials),
 };
@@ -61,10 +62,6 @@ const physicianSchema = {
     <meta name="viewport" content="width=device-width" />
     <meta name="theme-color" content="#0b2558" />
     <meta name="description" content={description} />
-    <meta
-      name="keywords"
-      content="cirujano general, cirugía laparoscópica, hernias, vesícula, cirugía gastrointestinal, cirujano GDL"
-    />
     <meta name="generator" content={Astro.generator} />
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
