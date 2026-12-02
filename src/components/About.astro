@@ -23,12 +23,71 @@ import { doctor } from "../config/doctor";
       <h2 class="section-title" id="about-title">Conoce a tu cirujano</h2>
       <p class="lead">Cirugía precisa. Acompañamiento humano.</p>
       <p class="section-copy">{doctor.bio}</p>
+           <div class="credentials">
+        <div>
+          <span aria-hidden="true">✦</span>
+          <p>
+            <b>Formación médica</b>
+            <small>{doctor.credentials.medicalUniversity}</small>
+            <small>Cédula profesional: {doctor.credentials.medicalLicense}</small>
+          </p>
+        </div>
 
-      <div class="credentials">
-        <div><span aria-hidden="true">✦</span><p><b>Certificado</b><small>{doctor.certifications[0]}</small></p></div>
-        <div><span aria-hidden="true">⌂</span><p><b>Práctica hospitalaria</b><small>{doctor.hospitals.join(" · ")}</small></p></div>
-        <div><span aria-hidden="true">◎</span><p><b>Mínima invasión</b><small>{doctor.certifications[2]}</small></p></div>
+        <div>
+          <span aria-hidden="true">◇</span>
+          <p>
+            <b>Especialidad en Cirugía General</b>
+            <small>{doctor.credentials.specialtyUniversity}</small>
+            <small>{doctor.credentials.residencyHospital}</small>
+            <small>Cédula de especialista: {doctor.credentials.specialistLicense}</small>
+          </p>
+        </div>
+
+        <div>
+          <span aria-hidden="true">✓</span>
+          <p>
+            <b>Certificación profesional</b>
+            <small>Consejo Mexicano de Cirugía General</small>
+            <small>Certificado: {doctor.credentials.boardCertificate}</small>
+            <small>Vigencia: {doctor.credentials.boardExpiration}</small>
+          </p>
+        </div>
+
+        <div>
+          <span aria-hidden="true">◎</span>
+          <p>
+            <b>Asociación profesional</b>
+            <small>Asociación Mexicana de Cirugía General</small>
+          </p>
+        </div>
+
+        <div>
+          <span aria-hidden="true">⌂</span>
+          <p>
+            <b>Consultorio</b>
+            <small>Hospital Ángeles Andares</small>
+          </p>
+        </div>
       </div>
+
+      <div class="credential-links">
+        <a
+          href="https://www.gob.mx/cedulaprofesional/es"
+          target="_blank"
+          rel="noopener"
+        >
+          Consultar cédulas profesionales ↗
+        </a>
+
+        <a
+          href="https://www.conacem.org.mx/buscador"
+          target="_blank"
+          rel="noopener"
+        >
+          Consultar certificación médica ↗
+        </a>
+      </div>
+
       <a class="text-link" href="#contacto">Conversemos sobre tu caso <span aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -165,3 +224,16 @@ import { doctor } from "../config/doctor";
     }
   }
 </style>
+.credential-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 24px;
+}
+
+.credential-links a {
+  color: var(--teal-600);
+  font-size: .78rem;
+  font-weight: 700;
+  text-decoration: underline;
+}
