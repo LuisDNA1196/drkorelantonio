@@ -1,0 +1,237 @@
+---
+const reels = {
+  "/cirugia-de-vesicula": [
+    {
+      title: "¿Cómo se forman las piedras en la vesícula?",
+      url: "https://www.instagram.com/reel/DgQfhOohxzu/",
+    },
+    {
+      title: "¿A dónde va la bilis después de la cirugía?",
+      url: "https://www.instagram.com/reel/DgYRPRSt544/",
+    },
+  ],
+  "/hernia-inguinal": [
+    {
+      title: "¿Qué pasa si mi hernia no duele?",
+      url: "https://www.instagram.com/reel/Da1Fq1ACLL2/",
+    },
+    {
+      title: "Valoración y tratamiento de las hernias",
+      url: "https://www.instagram.com/reel/DfAkBtsDfZM/",
+    },
+  ],
+  "/hernia-umbilical": [
+    {
+      title: "¿Una hernia umbilical puede cerrar sola?",
+      url: "https://www.instagram.com/reel/DfIBDxWj4yh/",
+    },
+  ],
+  "/apendicitis": [
+    {
+      title: "La apendicitis no siempre presenta síntomas clásicos",
+      url: "https://www.instagram.com/reel/Db67wlbjF8t/",
+    },
+  ],
+};
+
+const currentPath = Astro.url.pathname.replace(/\/$/, "");
+const selectedReels = reels[currentPath as keyof typeof reels] ?? [];
+---
+
+{selectedReels.length > 0 && (
+  <section class="related-reels">
+    <div class="container">
+      <p class="reels-label">Educación para pacientes</p>
+      <h2>Te explico más en video</h2>
+      <p class="reels-intro">
+        Conoce más sobre estas enfermedades y sus alternativas
+        de tratamiento.
+      </p>
+
+      <div class="reels-grid">
+        {selectedReels.map((reel) => (
+          <article class="reel-card">
+            <h3>{reel.title}</h3>
+
+            <button type="button" class="reel-button" data-load-reel>
+              <span class="play-icon" aria-hidden="true">▶</span>
+              Ver video
+            </button>
+
+            <div class="reel-player"></div>
+
+            <template>
+              <blockquote
+                class="instagram-media"
+                data-instgrm-permalink={reel.url}
+                data-instgrm-version="14"
+              >
+                <a href={reel.url}>Ver publicación en Instagram</a>
+              </blockquote>
+            </template>
+
+            <a
+              class="instagram-link"
+              href={reel.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir en Instagram ↗
+            </a>
+          </article>
+        ))}
+      </div>
+
+      <p class="reels-note">
+        Al activar un video se carga contenido externo de Instagram.
+      </p>
+    </div>
+  </section>
+)}
+
+<script>
+  const instagram = window as Window & {
+    instgrm?: {
+      Embeds: {
+        process: () => void;
+      };
+    };
+  };
+
+  document.querySelectorAll<HTMLButtonElement>("[data-load-reel]")
+    .forEach((button) => {
+      button.addEventListener("click", () => {
+        const card = button.closest(".reel-card");
+        const template = card?.querySelector("template");
+        const player = card?.querySelector(".reel-player");
+
+        if (!template || !player) return;
+
+        player.appendChild(template.content.cloneNode(true));
+        button.hidden = true;
+
+        if (instagram.instgrm) {
+          instagram.instgrm.Embeds.process();
+          return;
+        }
+
+        const existingScript = document.querySelector(
+          "script[data-instagram-embed]"
+        );
+
+        if (existingScript) {
+          existingScript.addEventListener("load", () => {
+            instagram.instgrm?.Embeds.process();
+          });
+          return;
+        }
+
+        const script = document.createElement("script");
+        script.src = "https://www.instagram.com/embed.js";
+        script.async = true;
+        script.setAttribute("data-instagram-embed", "true");
+        script.onload = () => {
+          instagram.instgrm?.Embeds.process();
+        };
+        document.body.appendChild(script);
+      });
+    });
+</script>
+
+<style>
+  .related-reels {
+    background: #f3f6fa;
+    padding: 55px 0;
+  }
+
+  .reels-label {
+    color: var(--teal-600);
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: .78rem;
+    font-weight: 800;
+  }
+
+  h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-weight: 400;
+    color: #0b2558;
+    margin: 12px 0;
+  }
+
+  .reels-intro {
+    color: var(--muted);
+    margin-bottom: 28px;
+  }
+
+  .reels-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 960px;
+  }
+
+  .reel-card {
+    background: white;
+    border: 1px solid #dce4ed;
+    border-radius: 16px;
+    padding: 22px;
+    min-width: 0;
+  }
+
+  h3 {
+    color: #0b2558;
+    font-family: Georgia, serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 18px;
+  }
+
+  .reel-button {
+    width: 100%;
+    min-height: 190px;
+    background: linear-gradient(135deg, #050d22, #0b2558);
+    color: white;
+    border: 0;
+    border-radius: 12px;
+    font-size: .95rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .play-icon {
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+
+  .reel-player {
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .instagram-link {
+    display: inline-block;
+    color: var(--teal-600);
+    font-size: .8rem;
+    font-weight: 700;
+    margin-top: 16px;
+  }
+
+  .reels-note {
+    font-size: .72rem;
+    color: var(--muted);
+    margin-top: 18px;
+  }
+
+  @media (max-width: 720px) {
+    .reels-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .related-reels {
+      padding: 35px 0;
+    }
+  }
+</style>
