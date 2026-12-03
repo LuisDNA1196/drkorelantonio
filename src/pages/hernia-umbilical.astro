@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import RelatedServices from "../components/RelatedServices.astro";
+import RelatedReels from "../components/RelatedReels.astro";
 import { Image } from "astro:assets";
 import heroImage from "../assets/doctor-korel-hero.jpg";
 import { doctor, whatsappUrl } from "../config/doctor";
@@ -265,6 +266,7 @@ const whatsapp = whatsappUrl(
       </ul>
 
     </section>
+<RelatedReels />
 <RelatedServices />
     <section class="procedure-cta">
       <div class="container">
