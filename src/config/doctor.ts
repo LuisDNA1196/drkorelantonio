@@ -68,7 +68,7 @@ tagline:
   },
   address: "Hospital Ángeles Andares, Av. Patria 1355, Piso 18, Consultorio 1825B, Puerta de Hierro, 45116 Zapopan, Jalisco.",
   phone: "+52 33 3488 6341",
-  whatsapp: "3334886341",
+  whatsapp: "523334886341",
   email: "md.korel.hl@gmail.com",
   schedule: ["Lunes a viernes · 09:00–19:00", "Sábado · 09:00–14:00"],
   socials: {
